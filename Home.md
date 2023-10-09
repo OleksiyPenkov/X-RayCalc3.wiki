@@ -8,4 +8,4 @@ Welcome to the X-RayCalc3 wiki!
 
 [Working with experimental data](working-with-experimental-data)
 
-
+[Manual curve fitting](Manual-curve-fitting)
