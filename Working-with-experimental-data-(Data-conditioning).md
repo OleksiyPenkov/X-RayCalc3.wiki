@@ -29,7 +29,7 @@ Now the curve is ready for the fitting:
 
 ![image](https://github.com/OleksiyPenkov/X-RayCalc3/assets/44129586/f09226c4-79c0-44dc-85f4-239da700bf89)
 
-Fitting result (Polynomial fir for layer thicknesses):
+Fitting result (Polynomial fit for layer thicknesses):
 
 ![image](https://github.com/OleksiyPenkov/X-RayCalc3/assets/44129586/5549da20-9a9d-4a25-83fd-e25cf2a3ca7c)
 
