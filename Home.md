@@ -4,6 +4,8 @@ Welcome to the X-RayCalc3 wiki!
 
 [User manual](user-manual)
 
+[Benchmarks](Benchmarks)
+
 ## How to
 
 [Create a model and run XRR calcultion](How-to-create-a-model-and-calculate-XRR)
