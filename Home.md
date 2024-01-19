@@ -6,6 +6,9 @@ Welcome to the X-RayCalc3 wiki!
 
 [Benchmarks](Benchmarks)
 
+[Troubleshooting](Troubleshooting)
+
+
 ## How to
 
 [Create a model and run XRR calcultion](How-to-create-a-model-and-calculate-XRR)
