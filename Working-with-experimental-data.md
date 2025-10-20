@@ -9,3 +9,4 @@ To add experimental data, proceed as follows:
 3 rows header
 
 You can also copy and paste table data directly from Origin.
+The recommended way is to import your data to Origin first, and then copy-paste to XRC.
