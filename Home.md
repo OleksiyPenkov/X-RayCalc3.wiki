@@ -13,7 +13,7 @@ Welcome to the X-RayCalc3 wiki!
 
 [Create a model and run XRR calculation](How-to-create-a-model-and-calculate-XRR)
 
-[Work with experimental data](working-with-experimental-data)
+[Working with experimental data](working-with-experimental-data)
 
 [Experimental data conditioning](Working-with-experimental-data-(Data-conditioning))
 
