@@ -11,9 +11,11 @@ Welcome to the X-RayCalc3 wiki!
 
 ## How to
 
-[Create a model and run XRR calcultion](How-to-create-a-model-and-calculate-XRR)
+[Create a model and run XRR calculation](How-to-create-a-model-and-calculate-XRR)
 
 [Work with experimental data](working-with-experimental-data)
+
+[Experimental data conditioning] Working-with-experimental-data-(Data-conditioning)
 
 [Do the manual curve fitting](Manual-curve-fitting)
 
