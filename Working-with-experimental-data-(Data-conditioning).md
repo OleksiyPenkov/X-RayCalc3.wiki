@@ -1,13 +1,13 @@
 This example shows how to condition experimental data for effective LFPSO fitting.
-An experimental cure was added to the project. 
+An experimental curve was added to the project. 
 
 ![image](https://github.com/OleksiyPenkov/X-RayCalc3/assets/44129586/6a2691e3-923a-4f57-bf8d-08ff58e53f31)
 
 Issues: 
-1) Long nosy tail
+1) Long noisy tail
 2) Shadowed region at the beginning of the curve
 3) Noise
-4) The curve is not normalized property, which appeared after switching to a linear scale:
+4) The curve is not a normalized property, which appeared after switching to a linear scale:
 
 ![image](https://github.com/OleksiyPenkov/X-RayCalc3/assets/44129586/2caa2acf-7393-4569-bee0-81725ce507f3)
 
